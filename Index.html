@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Medway Wildlife</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7f2;
+  color: #24352b;
+}
+
+header {
+  background: #173d2b;
+  color: white;
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+header h1 {
+  font-size: 27px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 8px;
+  font-weight: bold;
+}
+
+.hero {
+  background: linear-gradient(90deg, #173d2b, #477c51);
+  color: white;
+  padding: 100px 8%;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 46px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 19px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: #e5c56b;
+  color: #173d2b;
+  padding: 14px 28px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 65px 8%;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.animals {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.animal {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #00000012;
+}
+
+.animal span {
+  font-size: 55px;
+}
+
+.animal h3 {
+  margin: 15px 0 10px;
+}
+
+.about {
+  background: #e4eee3;
+}
+
+footer {
+  background: #173d2b;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+@media(max-width: 600px) {
+  .hero h2 {
+    font-size: 34px;
+  }
+  header {
+    justify-content: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🌿 Medway Wildlife</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#animals">Animals</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h2>Discover the Wild.</h2>
+  <p>A vision for an exciting new wildlife attraction in Medway.</p>
+  <a href="#animals" class="btn">Explore Our Animals</a>
+</div>
+
+<section id="animals">
+  <h2>Meet Our Animals</h2>
+  <p>Discover some of the amazing animals that could call Medway Wildlife home.</p>
+
+  <div class="animals">
+
+    <div class="animal">
+      <span>🦜</span>
+      <h3>Tropical Birds</h3>
+      <p>Colourful birds from around the world.</p>
+    </div>
+
+    <div class="animal">
+      <span>🐍</span>
+      <h3>Reptiles</h3>
+      <p>Discover fascinating snakes and lizards.</p>
+    </div>
+
+    <div class="animal">
+      <span>🐢</span>
+      <h3>Tortoises</h3>
+      <p>Meet some incredible shelled creatures.</p>
+    </div>
+
+    <div class="animal">
+      <span>🦎</span>
+      <h3>Wildlife Discovery</h3>
+      <p>Learn about amazing animals and their habitats.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2>About Medway Wildlife</h2>
+  <p>
+    Medway Wildlife is a proposed wildlife park concept
+    focused on animal care, conservation, education
+    and unforgettable wildlife experiences.
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 Medway Wildlife | A wildlife park concept</p>
+</footer>
+
+</body>
+</html>
